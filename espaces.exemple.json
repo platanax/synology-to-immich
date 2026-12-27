@@ -1,0 +1,12 @@
+{
+  "_aide": [
+    "One entry per Synology Photos 'space': a DSM user name, or the folder of the shared space (e.g. /volume1/photo).",
+    "compte_immich: the Immich account that indexes these files (its external library).",
+    "dossier: the path of these files AS SEEN FROM THE IMMICH CONTAINER (right-hand side of the 'volumes:' mount)."
+  ],
+  "espaces": {
+    "alice": { "compte_immich": "alice", "dossier": "/mnt/photos-alice" },
+    "bob":   { "compte_immich": "bob",   "dossier": "/mnt/photos-bob" },
+    "/volume1/photo": { "compte_immich": "alice", "dossier": "/mnt/photos-shared" }
+  }
+}
